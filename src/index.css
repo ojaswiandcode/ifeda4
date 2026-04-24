@@ -23,7 +23,7 @@ body {
 .sidebar {
   width: 250px;
   padding: 20px;
-  background: linear-gradient(180deg, #2563eb, #1d4ed8);
+  background: linear-gradient(180deg, #1acad6, #0d786c);
   color: white;
 }
 
@@ -87,7 +87,7 @@ button {
   border: none;
   padding: 10px 16px;
   border-radius: 10px;
-  background: #2563eb;
+  background: #15e0e4;
   color: white;
   cursor: pointer;
 }

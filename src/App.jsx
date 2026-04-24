@@ -1,10 +1,9 @@
 import { useState } from "react";
 import "./App.css";
-
+import { Routes, Route, Link, Navigate } from "react-router-dom";
 export default function App() {
   const [page, setPage] = useState("dashboard");
   const [dark, setDark] = useState(false);
-
   const marks = [
     { subject: "Mathematics", score: 40, total: 40 },
     { subject: "Cloud Computer", score: 40, total: 40 },
@@ -25,28 +24,31 @@ export default function App() {
             className={page === "dashboard" ? "active" : ""}
             onClick={() => setPage("dashboard")}
           >
-            Dashboard
+            <li><Link to="/home">Dashboard</Link></li>
+
           </li>
 
           <li
             className={page === "attendance" ? "active" : ""}
             onClick={() => setPage("attendance")}
           >
-            Attendance
+            <li><Link to="/attendance">Attendance</Link></li>
+
           </li>
 
           <li
             className={page === "marks" ? "active" : ""}
             onClick={() => setPage("marks")}
           >
-            Marks
+            <li><Link to="/marks">Marks</Link></li>
+
           </li>
 
           <li
             className={page === "profile" ? "active" : ""}
             onClick={() => setPage("profile")}
           >
-            Profile
+            <li><Link to="/profile">Profile</Link></li>
           </li>
         </ul>
       </aside>
@@ -231,8 +233,8 @@ export default function App() {
               <h2>Self Details</h2>
               <p>Name: Lokesh Garg</p>
               <p>Addess: Palwal,Harayana</p>
-              <p>Email: lokesh@gmail.com</p>
-              <p>Phone: 9876543210</p>
+              <p>Email: lokeshgarg0511@gmail.com</p>
+              <p>Phone: 9215340009</p>
             </div>
 
             {/* College Details */}
@@ -241,8 +243,8 @@ export default function App() {
               <p>Mode: Student</p>
               <p>Course: BCA (AI & DS)</p>
               <p>Section: D</p>
-              <p>Roll No: 2501060145</p>
-              <p>Email: 2501060145@krmu.edu.in</p>
+              <p>Roll No: 2501060179</p>
+              <p>Email: 2501060179@krmu.edu.in</p>
               <p>Semester: 2nd</p>
               <p>Year: 1st</p>
               <p>Session: 2025 - 2028</p>
