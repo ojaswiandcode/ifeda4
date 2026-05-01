@@ -212,11 +212,11 @@ export default function App() {
         {page === "profile" && (
           <div className="cards">
             {/* Profile Image */}
-            <div className="card">
+            {/* <div className="card">
               <h2>Profile Image</h2>
 
               <img
-                src="https://i.pravatar.cc/200?img=12"
+                src=c:\Users\Vinay Pandey\Desktop\OIP.jfif"
                 alt="profile"
                 style={{
                   width: "150px",
@@ -226,15 +226,15 @@ export default function App() {
                   marginTop: "10px"
                 }}
               />
-            </div>
+            </div> */}
 
             {/* Self Details */}
             <div className="card">
               <h2>Self Details</h2>
-              <p>Name: Lokesh Garg</p>
-              <p>Addess: Palwal,Harayana</p>
-              <p>Email: lokeshgarg0511@gmail.com</p>
-              <p>Phone: 9215340009</p>
+              <p>Name: Ojaswi Pandey</p>
+              <p>Addess:Delhi</p>
+              <p>Email: ojaswipandey2025@gmail.com</p>
+              <p>Phone: 9990501300</p>
             </div>
 
             {/* College Details */}
@@ -243,8 +243,8 @@ export default function App() {
               <p>Mode: Student</p>
               <p>Course: BCA (AI & DS)</p>
               <p>Section: D</p>
-              <p>Roll No: 2501060179</p>
-              <p>Email: 2501060179@krmu.edu.in</p>
+              <p>Roll No: 2501060183</p>
+              <p>Email: 2501060183@krmu.edu.in</p>
               <p>Semester: 2nd</p>
               <p>Year: 1st</p>
               <p>Session: 2025 - 2028</p>
